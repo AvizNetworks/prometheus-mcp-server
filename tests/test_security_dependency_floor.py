@@ -5,7 +5,13 @@ from pathlib import Path
 import pytest
 
 PIN_FILE = Path(__file__).resolve().parents[1] / "uv.lock"
-FLOORS = {"pyjwt": "2.14.0", "authlib": "1.9.0", "certifi": "2026.10.18"}
+FLOORS = {
+    "pyjwt": "2.14.0",
+    "authlib": "1.9.1",
+    "certifi": "2026.10.18",
+    "docutils": "0.23.1",
+    "mcp": "1.30.0",
+}
 
 
 def _version(text):
